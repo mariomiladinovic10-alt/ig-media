@@ -139,3 +139,8 @@ Every finished video ships with all of this, no exceptions:
 - New tool tools/animate/build_txt.py builds a week of text videos from txt/meta.json (txtbg scenes, assemble2, thumb cover).
 - YouTube 30 day ranking (Metricool, 16 Nov): Stop waiting 3,317 views / 111 likes (now #1), They laughed 2,789, The Text He Wrote at 2 AM 1,887; animated stories average ~1,460 views; static quotes ~850; bottom: Guilt quote 114, Ordinary Tuesday quote 194, Walking away 339. Metricool has no YouTube rows after 10 Nov yet.
 - TikTok still disconnected (no analytics, 16 Nov TikTok photo post failed).
+
+## 18. Weekly run 23 Nov 2026
+- OpenArt still 7 credits (cheapest image 10, PixVerse V6 clip 50: nothing affordable), so the 7 B slots of 29 Nov to 5 Dec are text videos qml-txt-1129..1205 on Instagram and TikTok only. Third week in a row with no new YouTube upload (last YouTube Short 15 Nov).
+- YouTube 30 day ranking unchanged (no new uploads): Stop waiting 3,321 / 111 likes, They laughed 2,789, The Text He Wrote at 2 AM 1,887; bottom: Guilt quote 116, Ordinary Tuesday quote 194, Walking away 339. New note: the text video with a txtbg figure "She Texted We Need to Talk" reached 983 views / 14 likes on YouTube, close to the animated average (~1,100 to 1,450), far above static quotes.
+- Instagram Reels (Metricool): best avg watch Her Dad Didn't Shake His Hand 9.1 s / 75% view rate, The More He Chased 9.5 s, 2 AM text 8.5 s; text videos cluster at 110 to 146 views. Instagram feed post insights return 0 in Metricool (data gap). TikTok: no data (still disconnected).
