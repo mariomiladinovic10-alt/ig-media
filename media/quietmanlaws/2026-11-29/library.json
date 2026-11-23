@@ -1,0 +1,244 @@
+[
+ {
+  "id": "qml-1129",
+  "date": "2026-11-29",
+  "cat": "disciplina",
+  "angle": "Starting late",
+  "text": "Starting late still beats *waiting* for a version of you that never shows up.",
+  "caption": "The perfect start date is a story we tell ourselves to feel safe. Late and moving beats ready and frozen 🖤",
+  "q": "What did you finally start later than you wanted?",
+  "tags": [
+   "#discipline",
+   "#startnow",
+   "#selfimprovement",
+   "#mindset",
+   "#consistency",
+   "#mensmindset",
+   "#quietmanlaws"
+  ],
+  "design": {
+   "align": "center",
+   "bright": 0.5,
+   "font": "anton",
+   "grain": 0.35,
+   "mono": true,
+   "overlay": 0.35,
+   "posY": 0.5,
+   "size": 0,
+   "tpl": "t3",
+   "bg": "beton"
+  },
+  "full": "The perfect start date is a story we tell ourselves to feel safe. Late and moving beats ready and frozen 🖤\n\nWhat did you finally start later than you wanted?\n\nFollow us for more @quietmanlaws 🖤🧠\n\n#discipline #startnow #selfimprovement #mindset #consistency #mensmindset #quietmanlaws",
+  "format": "image"
+ },
+ {
+  "id": "qml-1130",
+  "date": "2026-11-30",
+  "cat": "odnosi",
+  "angle": "Real argument",
+  "text": "The argument usually isn't about the *dishes.* Find what it is really about.",
+  "caption": "Small fights are often a big feeling wearing a small costume. Ask what it really means to them and the dishes get easy 🍽️",
+  "q": "What was your last argument really about?",
+  "tags": [
+   "#relationships",
+   "#communication",
+   "#relationshipadvice",
+   "#emotionalintelligence",
+   "#couples",
+   "#mensmindset",
+   "#quietmanlaws"
+  ],
+  "design": {
+   "align": "center",
+   "bright": 0.45,
+   "font": "cormorant",
+   "grain": 0.45,
+   "mono": true,
+   "overlay": 0.2,
+   "posY": 0.5,
+   "size": 0,
+   "tpl": "t5",
+   "bg": "kisa"
+  },
+  "full": "Small fights are often a big feeling wearing a small costume. Ask what it really means to them and the dishes get easy 🍽️\n\nWhat was your last argument really about?\n\nFollow us for more @quietmanlaws 🖤🧠\n\n#relationships #communication #relationshipadvice #emotionalintelligence #couples #mensmindset #quietmanlaws",
+  "format": "image"
+ },
+ {
+  "id": "qml-1201",
+  "date": "2026-12-01",
+  "cat": "psihologija",
+  "angle": "Outgrowing",
+  "text": "Signs you're finally *outgrowing* the old version of you.",
+  "caption": "Growth rarely announces itself. It shows up as small changes you only notice when you look back 🌱",
+  "q": "Which one have you noticed in yourself lately?",
+  "tags": [
+   "#personalgrowth",
+   "#selfimprovement",
+   "#mindset",
+   "#growth",
+   "#menspsychology",
+   "#mensmindset",
+   "#quietmanlaws"
+  ],
+  "design": {
+   "align": "left",
+   "bright": 0.28,
+   "font": "dmserif",
+   "grain": 0.2,
+   "mono": true,
+   "overlay": 0,
+   "posY": 0.56,
+   "size": 0,
+   "tpl": "t4",
+   "bg": "prozor"
+  },
+  "full": "Growth rarely announces itself. It shows up as small changes you only notice when you look back 🌱\n\nWhich one have you noticed in yourself lately?\n\nFollow us for more @quietmanlaws 🖤🧠\n\n#personalgrowth #selfimprovement #mindset #growth #menspsychology #mensmindset #quietmanlaws",
+  "format": "carousel",
+  "slides": [
+   "Signs you're finally *outgrowing* the old version of you.",
+   "Quiet weekends stop feeling like *loneliness.*",
+   "You leave conversations that turn into *gossip.*",
+   "Old friends call you *boring* and you don't argue.",
+   "You'd rather be *rested* than impressive.",
+   "Your goals stop needing an *audience.*",
+   "*Save* this. Follow @quietmanlaws for more."
+  ]
+ },
+ {
+  "id": "qml-1202",
+  "date": "2026-12-02",
+  "cat": "raskidi",
+  "angle": "Closure",
+  "text": "Closure is not a conversation with her. It's a *decision* you make alone.",
+  "caption": "Waiting for the perfect final talk keeps the door half open. You can close it yourself, quietly and for good 🖤",
+  "q": "What helped you finally let go?",
+  "tags": [
+   "#breakup",
+   "#closure",
+   "#movingon",
+   "#healing",
+   "#heartbreak",
+   "#mensmindset",
+   "#quietmanlaws"
+  ],
+  "design": {
+   "align": "center",
+   "bright": 0.55,
+   "font": "playfair",
+   "grain": 0.3,
+   "mono": true,
+   "overlay": 0.55,
+   "posY": 0.52,
+   "size": 0,
+   "tpl": "t2",
+   "bg": "silueta"
+  },
+  "full": "Waiting for the perfect final talk keeps the door half open. You can close it yourself, quietly and for good 🖤\n\nWhat helped you finally let go?\n\nFollow us for more @quietmanlaws 🖤🧠\n\n#breakup #closure #movingon #healing #heartbreak #mensmindset #quietmanlaws",
+  "format": "image"
+ },
+ {
+  "id": "qml-1203",
+  "date": "2026-12-03",
+  "cat": "psihologija",
+  "angle": "Critics",
+  "text": "The loudest critics are rarely the ones who have *tried* it themselves.",
+  "caption": "Opinions are free and effort is expensive. Weigh feedback by whether the person has ever stood where you are standing 🧠",
+  "q": "Whose opinion stopped mattering once you noticed this?",
+  "tags": [
+   "#criticism",
+   "#mindset",
+   "#selfbelief",
+   "#discipline",
+   "#selfimprovement",
+   "#mensmindset",
+   "#quietmanlaws"
+  ],
+  "design": {
+   "align": "center",
+   "bright": 0.55,
+   "font": "cormorant",
+   "grain": 0.3,
+   "mono": true,
+   "overlay": 0.45,
+   "posY": 0.5,
+   "size": 0,
+   "tpl": "t1",
+   "bg": "hodnik"
+  },
+  "full": "Opinions are free and effort is expensive. Weigh feedback by whether the person has ever stood where you are standing 🧠\n\nWhose opinion stopped mattering once you noticed this?\n\nFollow us for more @quietmanlaws 🖤🧠\n\n#criticism #mindset #selfbelief #discipline #selfimprovement #mensmindset #quietmanlaws",
+  "format": "image"
+ },
+ {
+  "id": "qml-1204",
+  "date": "2026-12-04",
+  "cat": "odnosi",
+  "angle": "Repair",
+  "text": "Strong couples still fight. They just know how to *come back* to each other.",
+  "caption": "No fights is not the goal. The way back after the fight is where trust gets built 🤝",
+  "q": "How do you two find your way back after an argument?",
+  "tags": [
+   "#relationships",
+   "#healthyrelationships",
+   "#communication",
+   "#relationshipgoals",
+   "#trust",
+   "#mensmindset",
+   "#quietmanlaws"
+  ],
+  "design": {
+   "align": "center",
+   "bright": 0.45,
+   "font": "anton",
+   "grain": 0.35,
+   "mono": true,
+   "overlay": 0.35,
+   "posY": 0.5,
+   "size": 0,
+   "tpl": "t3",
+   "bg": "grad"
+  },
+  "full": "No fights is not the goal. The way back after the fight is where trust gets built 🤝\n\nHow do you two find your way back after an argument?\n\nFollow us for more @quietmanlaws 🖤🧠\n\n#relationships #healthyrelationships #communication #relationshipgoals #trust #mensmindset #quietmanlaws",
+  "format": "image"
+ },
+ {
+  "id": "qml-1205",
+  "date": "2026-12-05",
+  "cat": "disciplina",
+  "angle": "Quiet comeback",
+  "text": "What a quiet comeback actually *looks* like.",
+  "caption": "Comebacks look loud in movies. In real life they are slow, quiet and a little lonely before they pay off 💪",
+  "q": "Which stage are you in right now?",
+  "tags": [
+   "#comeback",
+   "#discipline",
+   "#selfimprovement",
+   "#consistency",
+   "#motivation",
+   "#mensmindset",
+   "#quietmanlaws"
+  ],
+  "design": {
+   "align": "left",
+   "bright": 0.6,
+   "font": "archivo",
+   "grain": 0.22,
+   "mono": true,
+   "overlay": 0,
+   "posY": 0.5,
+   "size": 0,
+   "tpl": "t1",
+   "bg": "dim"
+  },
+  "full": "Comebacks look loud in movies. In real life they are slow, quiet and a little lonely before they pay off 💪\n\nWhich stage are you in right now?\n\nFollow us for more @quietmanlaws 🖤🧠\n\n#comeback #discipline #selfimprovement #consistency #motivation #mensmindset #quietmanlaws",
+  "format": "carousel",
+  "slides": [
+   "What a quiet comeback actually *looks* like.",
+   "You stop announcing the *plan.*",
+   "You show up on the days you don't *feel* it.",
+   "You lose a few people who liked you *stuck.*",
+   "You get *boring* for a while.",
+   "Then one day they ask what *changed.*",
+   "*Save* this. Follow @quietmanlaws for more."
+  ]
+ }
+]

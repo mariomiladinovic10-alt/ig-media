@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1130",
+ "seed": 1130,
+ "text_y": 560,
+ "series": "REAL SCENARIOS",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "THE GUYS MADE A JOKE ABOUT *HER.*"
+    },
+    {
+     "t": 2.1,
+     "text": "SHE WAS SITTING RIGHT *THERE.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "EVERYONE LAUGHED. WAITING FOR *HIM.*"
+    },
+    {
+     "t": 2.1,
+     "text": "HE DIDN'T LAUGH. HE SET DOWN HIS *GLASS.*"
+    },
+    {
+     "t": 4.2,
+     "text": "\"NOT ABOUT HER. NOT *EVER.*\""
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "THE WHOLE TABLE WENT *QUIET.*"
+    },
+    {
+     "t": 2.1,
+     "text": "ON THE WAY HOME SHE HELD HIS *HAND.*"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "SHE KNEW EXACTLY WHERE SHE *STOOD.*",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}

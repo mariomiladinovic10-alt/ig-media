@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1129",
+ "seed": 1129,
+ "text_y": 560,
+ "series": "THE DISCIPLINE SERIES",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HIS DAD CALLED IT A *HOBBY.*"
+    },
+    {
+     "t": 2.1,
+     "text": "SAID REAL MEN GET REAL *JOBS.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "EVERY NIGHT AFTER SHIFT. THE *GARAGE.*"
+    },
+    {
+     "t": 2.1,
+     "text": "SAWDUST. BURNED HANDS. NO *BUYERS.*"
+    },
+    {
+     "t": 4.2,
+     "text": "YEAR TWO. FIRST TABLE *SOLD.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "LAST WEEK HIS DAD ASKED FOR A *CHAIR.*"
+    },
+    {
+     "t": 2.1,
+     "text": "HE BUILT IT FOR *FREE.*"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "HE NEVER NEEDED TO WIN THE *ARGUMENT.*",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}

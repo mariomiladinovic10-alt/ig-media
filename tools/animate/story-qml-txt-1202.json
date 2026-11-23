@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1202",
+ "seed": 1202,
+ "text_y": 560,
+ "series": "EMOTIONAL TRUTH",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "SHE ONLY TEXTED WHEN SHE WAS *BORED.*"
+    },
+    {
+     "t": 2.1,
+     "text": "HE ALWAYS ANSWERED IN *SECONDS.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "FRIDAY. 11 PM. \"YOU *UP?*\""
+    },
+    {
+     "t": 2.1,
+     "text": "HE STARTED TYPING. THEN *STOPPED.*"
+    },
+    {
+     "t": 4.2,
+     "text": "HE PUT THE PHONE FACE *DOWN.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "SATURDAY MORNING. HE WENT FOR A *RUN.*"
+    },
+    {
+     "t": 2.1,
+     "text": "THE PHONE BUZZED. HE KEPT *RUNNING.*"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "HE STOPPED BEING SOMEONE'S *BACKUP* PLAN.",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}

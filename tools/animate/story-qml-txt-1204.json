@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1204",
+ "seed": 1204,
+ "text_y": 560,
+ "series": "STORIES OF SELF RESPECT",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HIS BOSS TOOK CREDIT FOR HIS *WORK.*"
+    },
+    {
+     "t": 2.1,
+     "text": "IN FRONT OF THE WHOLE *TEAM.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HE FELT THE HEAT. SAID *NOTHING.*"
+    },
+    {
+     "t": 2.1,
+     "text": "NEXT MORNING. HIS BOSS'S *OFFICE.*"
+    },
+    {
+     "t": 4.2,
+     "text": "CALM VOICE. FILES ON THE *DESK.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "NO SCENE. NO *THREATS.*"
+    },
+    {
+     "t": 2.1,
+     "text": "NEXT MEETING, HIS NAME WAS ON THE *SLIDE.*"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "CALM AND CLEAR BEATS LOUD AND *RIGHT.*",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1205",
+ "seed": 1205,
+ "text_y": 560,
+ "series": "THE DISCIPLINE SERIES",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HE ORDERED WATER. THE TABLE *LAUGHED.*"
+    },
+    {
+     "t": 2.1,
+     "text": "\"WHAT, ARE YOU *SICK?*\""
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "THE INVITES SLOWED *DOWN.*"
+    },
+    {
+     "t": 2.1,
+     "text": "SO HE FILLED SATURDAYS. GYM. *BOOKS.*"
+    },
+    {
+     "t": 4.2,
+     "text": "SIX MONTHS. CLEAR HEAD. REAL *SAVINGS.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "THEN A TEXT FROM THE LOUDEST *ONE.*"
+    },
+    {
+     "t": 2.1,
+     "text": "\"HOW DID YOU *DO* IT?\""
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "THE ONES WHO MOCK YOU LATER ASK *HOW.*",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1201",
+ "seed": 1201,
+ "text_y": 560,
+ "series": "THE DISCIPLINE SERIES",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HIS FIRST BUSINESS *FAILED.*"
+    },
+    {
+     "t": 2.1,
+     "text": "THE WHOLE STREET SAW THE SIGN COME *DOWN.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HE TOOK A NIGHT JOB. KEPT *NOTES.*"
+    },
+    {
+     "t": 2.1,
+     "text": "EVERY MISTAKE. EVERY *LESSON.*"
+    },
+    {
+     "t": 4.2,
+     "text": "TWO YEARS LATER. SAME STREET. NEW *SIGN.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "THIS TIME HE DIDN'T POST IT *ONLINE.*"
+    },
+    {
+     "t": 2.1,
+     "text": "HE JUST OPENED THE *DOOR.*"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "HE FAILED IN PUBLIC. NOW HE BUILDS *QUIETLY.*",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}

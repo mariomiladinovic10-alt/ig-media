@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1203",
+ "seed": 1203,
+ "text_y": 560,
+ "series": "THE DISCIPLINE SERIES",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "29 YEARS OLD. ZERO PULL *UPS.*"
+    },
+    {
+     "t": 2.1,
+     "text": "THE GYM REGULARS *SMIRKED.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HE HUNG FROM THE BAR ANYWAY. *DAILY.*"
+    },
+    {
+     "t": 2.1,
+     "text": "TEN SECONDS. THEN *TWENTY.*"
+    },
+    {
+     "t": 4.2,
+     "text": "MONTH FOUR. ONE SHAKY *REP.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "NOBODY CLAPPED. HE DIDN'T *NEED* IT."
+    },
+    {
+     "t": 2.1,
+     "text": "HE CHALKED UP FOR REP *TWO.*"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "ONE IS THE HARDEST NUMBER TO *REACH.*",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}
