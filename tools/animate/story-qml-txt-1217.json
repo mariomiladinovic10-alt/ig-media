@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1217",
+ "seed": 1217,
+ "text_y": 560,
+ "series": "STORIES OF SELF RESPECT",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "THIRD MOVING DAY THIS *YEAR.*"
+    },
+    {
+     "t": 2.1,
+     "text": "NONE OF THEM WERE *HIS.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HIS OWN PROJECT SAT UNTOUCHED FOR *MONTHS.*"
+    },
+    {
+     "t": 2.1,
+     "text": "SATURDAY. ANOTHER TEXT. \"YOU *FREE?*\""
+    },
+    {
+     "t": 4.2,
+     "text": "HE TYPED \"NOT THIS *TIME.*\""
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "NOBODY GOT *ANGRY.*"
+    },
+    {
+     "t": 2.1,
+     "text": "THEY JUST ASKED SOMEONE *ELSE.*"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "HIS SATURDAYS WERE HIS TO *GIVE.*",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}

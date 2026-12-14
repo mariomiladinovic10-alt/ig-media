@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1218",
+ "seed": 1218,
+ "text_y": 560,
+ "series": "THE DISCIPLINE SERIES",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HE STUTTERS. HIS BROTHER ASKED HIM FOR THE *TOAST.*"
+    },
+    {
+     "t": 2.1,
+     "text": "THE COUSINS TRADED *LOOKS.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "THREE MONTHS. THE CAR. THE *MIRROR.*"
+    },
+    {
+     "t": 2.1,
+     "text": "SAME TWO MINUTES. EVERY *NIGHT.*"
+    },
+    {
+     "t": 4.2,
+     "text": "WEDDING DAY. HE STUCK ON THE FIRST *WORD.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HE BREATHED. STARTED *AGAIN.*"
+    },
+    {
+     "t": 2.1,
+     "text": "THE WHOLE ROOM STOOD *UP.*"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "BRAVE IS FINISHING WHILE THEY *WATCH.*",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}

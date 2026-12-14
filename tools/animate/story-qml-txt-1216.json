@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1216",
+ "seed": 1216,
+ "text_y": 560,
+ "series": "THE DISCIPLINE SERIES",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "40 YEARS OLD. BACK IN *CLASS.*"
+    },
+    {
+     "t": 2.1,
+     "text": "HIS BROTHER CALLED IT A MIDLIFE *CRISIS.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HOMEWORK AT THE KITCHEN *TABLE.*"
+    },
+    {
+     "t": 2.1,
+     "text": "HIS DAUGHTER DOING HERS ACROSS FROM *HIM.*"
+    },
+    {
+     "t": 4.2,
+     "text": "SHE WATCHED HIM FAIL THE FIRST *TEST.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "SHE ALSO WATCHED HIM SIT DOWN THE NEXT *NIGHT.*"
+    },
+    {
+     "t": 2.1,
+     "text": "GRADUATION. SHE CLAPPED THE *LOUDEST.*"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "SHE LEARNED HOW TO GET BACK *UP.*",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}

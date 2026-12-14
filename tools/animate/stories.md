@@ -37,6 +37,13 @@
 | qml-txt-1203 | TEXT VIDEO (THE DISCIPLINE SERIES): 29 years old and he couldn't do a single pull up | 29 YEARS OLD. ZERO PULL UPS. | ONE IS THE HARDEST NUMBER TO REACH. |
 | qml-txt-1204 | TEXT VIDEO (STORIES OF SELF RESPECT): His boss took credit for his work in front of everyone | HIS BOSS TOOK CREDIT FOR HIS WORK. | CALM AND CLEAR BEATS LOUD AND RIGHT. |
 | qml-txt-1205 | TEXT VIDEO (THE DISCIPLINE SERIES): He ordered water at the bar and his friends laughed | HE ORDERED WATER. THE TABLE LAUGHED. | THE ONES WHO MOCK YOU LATER ASK HOW. |
+| qml-txt-1214 | TEXT VIDEO (THE DISCIPLINE SERIES): 41 job rejections and his roommate kept score | 41 APPLICATIONS. 41 REJECTIONS. | HE STOPPED ASKING. STARTED SHOWING. |
+| qml-txt-1215 | TEXT VIDEO (REAL SCENARIOS): Her best friend said he was too quiet for her | HER BEST FRIEND SAID HE WAS TOO QUIET. | QUIET ISN'T THE SAME AS ABSENT. |
+| qml-txt-1216 | TEXT VIDEO (THE DISCIPLINE SERIES): 40 years old and his brother called night school a midlife crisis | 40 YEARS OLD. BACK IN CLASS. | SHE LEARNED HOW TO GET BACK UP. |
+| qml-txt-1217 | TEXT VIDEO (STORIES OF SELF RESPECT): Third time this year his friends asked him to help them move | THIRD MOVING DAY THIS YEAR. | HIS SATURDAYS WERE HIS TO GIVE. |
+| qml-txt-1218 | TEXT VIDEO (THE DISCIPLINE SERIES): He stutters and his brother asked him to give the wedding toast | HE STUTTERS. HIS BROTHER ASKED HIM FOR THE TOAST. | BRAVE IS FINISHING WHILE THEY WATCH. |
+| qml-txt-1219 | TEXT VIDEO (REAL SCENARIOS): He found out her mom knew about every fight | HER MOM KNEW ABOUT EVERY FIGHT. | BE THE PLACE SHE BRINGS IT FIRST. |
+| qml-txt-1220 | TEXT VIDEO (THE DISCIPLINE SERIES): The night shift guys called him professor for reading on breaks | NIGHT SHIFT. THEY CALLED HIM PROFESSOR. | HIS BREAKS BUILT WHAT HIS SHIFTS COULDN'T. |
 
 
 - 1 Nov 2026: qml-anim-10 "The Text He Wrote at 2 AM" scheduled 2 Nov 20:00 Europe/Belgrade on Instagram, YouTube and TikTok (Metricool uuids -7887992920873415998, -92276105816813843, -6095200636551672453), cover qml-anim-10_cover2.jpg (clean style). qml-anim-09 posts switched to qml-anim-09_cover3.jpg (clean style).
@@ -50,3 +57,5 @@
 - 16 Nov 2026 (weekly run): OpenArt 7 credits (kling 3 omni image 10, not affordable), so the 7 main videos of 22 to 28 Nov are text videos qml-txt-1122..1128 (tools/animate/build_txt.py), Instagram and TikTok only (no YouTube, Mario 10 Nov). B 22:00 Belgrade, A image posts 01:00 (carousels 24 and 28 Nov), stories 19:00. All 18 remaining YouTube static quote / text Shorts (16 to 27 Nov) set to draft.
 
 - 23 Nov 2026 (weekly run): OpenArt 7 credits (cheapest image 10, PixVerse clip 50, nothing affordable), so the 7 main videos of 29 Nov to 5 Dec are text videos qml-txt-1129..1205 (build_txt.py), Instagram and TikTok only, no YouTube. B 22:00 Belgrade (16:00 NY), A image posts 01:00 (carousels 1 and 5 Dec), stories 19:00.
+
+- 14 Dec 2026 (weekly run): OpenArt 0 credits (kling 3 omni image 10, nothing affordable), so the 7 main videos of 14 to 20 Dec are text videos qml-txt-1214..1220 (build_txt.py), Instagram and TikTok only, no YouTube. B 22:00 Belgrade (16:00 NY), A image posts 15 to 21 Dec 01:00 (carousels 15 and 19 Dec), stories 19:00. Nothing was scheduled or published 6 to 13 Dec (no weekly run filled that week).

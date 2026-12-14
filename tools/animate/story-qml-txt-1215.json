@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1215",
+ "seed": 1215,
+ "text_y": 560,
+ "series": "REAL SCENARIOS",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HER BEST FRIEND SAID HE WAS TOO *QUIET.*"
+    },
+    {
+     "t": 2.1,
+     "text": "HE HEARD IT FROM THE *HALLWAY.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "HE COULD HAVE BEEN LOUDER AT *DINNER.*"
+    },
+    {
+     "t": 2.1,
+     "text": "INSTEAD HE REMEMBERED HER SISTER'S *NAME.*"
+    },
+    {
+     "t": 4.2,
+     "text": "FIXED THE FLAT TIRE NOBODY *MENTIONED.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "WEEKS LATER HER FRIEND'S CAR BROKE *DOWN.*"
+    },
+    {
+     "t": 2.1,
+     "text": "GUESS WHO SHE *CALLED.*"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "QUIET ISN'T THE SAME AS *ABSENT.*",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}

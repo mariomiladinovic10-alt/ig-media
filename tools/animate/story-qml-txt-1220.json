@@ -1,0 +1,88 @@
+{
+ "id": "qml-txt-1220",
+ "seed": 1220,
+ "text_y": 560,
+ "series": "THE DISCIPLINE SERIES",
+ "scenes": [
+  {
+   "clip": "bg1.png",
+   "dur": 4.2,
+   "push": [
+    1.0,
+    1.05
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "NIGHT SHIFT. THEY CALLED HIM *PROFESSOR.*"
+    },
+    {
+     "t": 2.1,
+     "text": "BECAUSE HE READ ON EVERY *BREAK.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg2.png",
+   "dur": 6.3,
+   "push": [
+    1.05,
+    1.1
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "TWENTY MINUTES. ONE CHAPTER. EVERY *NIGHT.*"
+    },
+    {
+     "t": 2.1,
+     "text": "ACCOUNTING. LOGISTICS. *SPANISH.*"
+    },
+    {
+     "t": 4.2,
+     "text": "TWO YEARS. FORTY BOOKS. NOBODY *ASKED.*"
+    }
+   ]
+  },
+  {
+   "clip": "bg3.png",
+   "dur": 6.8,
+   "push": [
+    1.1,
+    1.15
+   ],
+   "cy": 0.62,
+   "beats": [
+    {
+     "t": 0.0,
+     "text": "THE NEW MANAGER NEEDED SOMEONE WHO SPOKE *SPANISH.*"
+    },
+    {
+     "t": 2.1,
+     "text": "THE NICKNAME STAYED. THE JOKE *DIDN'T.*"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.7,
+   "type": "hit"
+  }
+ ],
+ "end": {
+  "text": "HIS BREAKS BUILT WHAT HIS SHIFTS *COULDN'T.*",
+  "sub": "Follow @quietmanlaws",
+  "dur": 2.6
+ }
+}
